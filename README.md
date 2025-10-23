@@ -6,6 +6,8 @@ Finding accurate information online has evolved beyond traditional search engine
 
 Your conversational research companion that searches, synthesizes, and cites sources automatically.
 
+<img width="2188" height="1422" alt="image" src="https://github.com/user-attachments/assets/6de8c490-30e4-440b-94a4-8f5b259e0377" />
+
 Perplexity AI transforms how people find information by combining advanced language models like GPT-4 and Claude with real-time web search capabilities. Rather than scrolling through endless search results, you get direct answers with numbered citations linking to original sources.
 
 The platform offers Pro Search for comprehensive research, delivering well-organized responses across multiple sources. Free users get limited Pro Searches daily, while Pro subscribers enjoy unlimited access. The Deep Research feature performs dozens of searches automatically and delivers comprehensive reports in 2-4 minutes.
